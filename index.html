@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pranob Jyoti Kalita — Lead Quality Engineer &amp; Payments SDET</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'class' };
+  </script>
+  <style>
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #ffffff !important; color: #0f172a !important; }
+      .card { border: 1px solid #cbd5e1 !important; box-shadow: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 transition-colors duration-200">
+  <div class="max-w-5xl mx-auto px-6 py-10">
+    <header class="flex flex-col md:flex-row md:items-center md:justify-between gap-6 border-b border-slate-800 pb-8">
+      <div>
+        <p class="text-xs uppercase tracking-widest text-emerald-400 font-semibold">London, United Kingdom</p>
+        <h1 class="text-3xl md:text-4xl font-bold mt-1">Pranob Jyoti Kalita</h1>
+        <p class="text-slate-300 mt-2 text-lg">Lead Quality Engineer &amp; Backend-Focused SDET · UK Payments &amp; Scheme Testing</p>
+        <div class="flex flex-wrap gap-3 mt-4 text-sm">
+          <a href="mailto:pranob.kalita90@gmail.com" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700">Email</a>
+          <a href="https://www.linkedin.com/in/pranobjyotikalita" target="_blank" rel="noreferrer" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700">LinkedIn</a>
+          <a href="https://github.com/pranobkalitalabs" target="_blank" rel="noreferrer" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700">GitHub</a>
+          <button onclick="window.print()" class="no-print px-3 py-1.5 rounded-lg bg-emerald-500 text-slate-950 font-semibold hover:bg-emerald-400">Print / Save PDF</button>
+        </div>
+      </div>
+      <div class="no-print self-start">
+        <button id="themeToggle" class="px-3 py-2 rounded-lg border border-slate-700 text-sm text-slate-200 hover:bg-slate-800">Toggle Theme</button>
+      </div>
+    </header>
+
+    <section class="grid grid-cols-2 md:grid-cols-4 gap-4 my-8">
+      <div class="card rounded-xl bg-slate-900 border border-slate-800 p-4">
+        <div class="text-2xl font-bold text-emerald-400">15 yrs</div>
+        <div class="text-xs text-slate-400 mt-1">Financial Services &amp; QE</div>
+      </div>
+      <div class="card rounded-xl bg-slate-900 border border-slate-800 p-4">
+        <div class="text-2xl font-bold text-emerald-400">~90%</div>
+        <div class="text-xs text-slate-400 mt-1">Regression Automation</div>
+      </div>
+      <div class="card rounded-xl bg-slate-900 border border-slate-800 p-4">
+        <div class="text-2xl font-bold text-emerald-400">320 / 15m</div>
+        <div class="text-xs text-slate-400 mt-1">Upgrade Suite Execution</div>
+      </div>
+      <div class="card rounded-xl bg-slate-900 border border-slate-800 p-4">
+        <div class="text-2xl font-bold text-emerald-400">12</div>
+        <div class="text-xs text-slate-400 mt-1">Multidisciplinary Squad</div>
+      </div>
+    </section>
+
+    <section class="mb-10">
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-4">
+        <h2 class="text-xl font-semibold">Core Impact &amp; Architecture</h2>
+        <div class="no-print flex flex-wrap gap-2 text-xs">
+          <button data-filter="all" class="filter-btn px-3 py-1.5 rounded-full bg-emerald-500 text-slate-950 font-semibold">All</button>
+          <button data-filter="payments" class="filter-btn px-3 py-1.5 rounded-full bg-slate-800 text-slate-200">Payments &amp; Schemes</button>
+          <button data-filter="quality" class="filter-btn px-3 py-1.5 rounded-full bg-slate-800 text-slate-200">Quality &amp; Backend</button>
+          <button data-filter="ops" class="filter-btn px-3 py-1.5 rounded-full bg-slate-800 text-slate-200">Cloud, LUAT/RTL &amp; Ops</button>
+        </div>
+      </div>
+      <div class="grid md:grid-cols-2 gap-4" id="highlightsGrid">
+        <div data-tag="payments" class="card rounded-xl bg-slate-900 border border-slate-800 p-5">
+          <h3 class="font-semibold text-emerald-300">Multi-Service Payments &amp; CoP</h3>
+          <p class="text-sm text-slate-300 mt-2">Coverage across Confirmation of Payee (Pay.UK directory migration), Payment Query Service, Payment Data Reports, and Payment Access Service, plus ISO 20022 instant payments.</p>
+        </div>
+        <div data-tag="quality" class="card rounded-xl bg-slate-900 border border-slate-800 p-5">
+          <h3 class="font-semibold text-emerald-300">High-Speed Upgrade Validation</h3>
+          <p class="text-sm text-slate-300 mt-2">~90% automated regression coverage and Spring Boot 3.x to 4.x validation via 320 positive/negative scenarios in ~15 minutes, with controlled manual gates for certs and new features.</p>
+        </div>
+        <div data-tag="ops" class="card rounded-xl bg-slate-900 border border-slate-800 p-5">
+          <h3 class="font-semibold text-emerald-300">OCP → GCP, LUAT/RTL &amp; Certs</h3>
+          <p class="text-sm text-slate-300 mt-2">End-to-end delivery from requirements through NFT, LUAT, and RTL; Pay.UK SSL/TLS certificate changes &amp; validation; ServiceNow CR tracking; Splunk &amp; Dynatrace triage.</p>
+        </div>
+        <div data-tag="quality" class="card rounded-xl bg-slate-900 border border-slate-800 p-5">
+          <h3 class="font-semibold text-emerald-300">Java &amp; Framework Engineering</h3>
+          <p class="text-sm text-slate-300 mt-2">Hands-on Java, Spring Boot, Kafka, REST Assured, Playwright, Cucumber, and Gatling; TESTA 2023 white paper contributor for Best Test Automation Project (Finance).</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="mb-10">
+      <h2 class="text-xl font-semibold mb-4">Pinned GitHub Repositories</h2>
+      <div class="grid md:grid-cols-2 gap-4">
+        <a href="https://github.com/pranobkalitalabs/platform-api-tests" target="_blank" rel="noreferrer" class="card rounded-xl bg-slate-900 border border-slate-800 hover:border-emerald-500/60 p-5 block">
+          <div class="font-semibold text-white">platform-api-tests</div>
+          <p class="text-sm text-slate-400 mt-1">Cucumber 7, REST Assured 5, and Allure 2 API BDD test automation suite.</p>
+        </a>
+        <a href="https://github.com/pranobkalitalabs/platform-performance-tests" target="_blank" rel="noreferrer" class="card rounded-xl bg-slate-900 border border-slate-800 hover:border-emerald-500/60 p-5 block">
+          <div class="font-semibold text-white">platform-performance-tests</div>
+          <p class="text-sm text-slate-400 mt-1">Performance and load testing suite for the platform.</p>
+        </a>
+        <a href="https://github.com/pranobkalitalabs/auth-service" target="_blank" rel="noreferrer" class="card rounded-xl bg-slate-900 border border-slate-800 hover:border-emerald-500/60 p-5 block">
+          <div class="font-semibold text-white">auth-service</div>
+          <p class="text-sm text-slate-400 mt-1">JWT authentication and user management microservice (Java / Spring Boot).</p>
+        </a>
+        <a href="https://github.com/pranobkalitalabs/address-service" target="_blank" rel="noreferrer" class="card rounded-xl bg-slate-900 border border-slate-800 hover:border-emerald-500/60 p-5 block">
+          <div class="font-semibold text-white">address-service</div>
+          <p class="text-sm text-slate-400 mt-1">Address lookup and geocoding microservice.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="mb-10">
+      <h2 class="text-xl font-semibold mb-4">Experience</h2>
+      <div class="space-y-4">
+        <div class="card rounded-xl bg-slate-900 border border-slate-800 p-5">
+          <div class="flex flex-wrap justify-between gap-2">
+            <h3 class="font-semibold text-white">Lead Quality Engineer — Lloyds Banking Group</h3>
+            <span class="text-sm text-slate-400">Dec 2022 – Present · London, UK</span>
+          </div>
+          <p class="text-sm text-slate-300 mt-2">12-person multidisciplinary squad. Owned requirements-to-RTL quality delivery across Confirmation of Payee, Payment Query Service, Payment Data Reports, and Payment Access Service; ISO 20022, OCP-to-GCP, Pay.UK SSL/TLS certificate changes, ServiceNow CRs, and Splunk/Dynatrace monitoring.</p>
+        </div>
+        <div class="card rounded-xl bg-slate-900 border border-slate-800 p-5">
+          <div class="flex flex-wrap justify-between gap-2">
+            <h3 class="font-semibold text-white">Senior Software Engineer in Test — Nationwide Building Society</h3>
+            <span class="text-sm text-slate-400">Feb 2022 – Dec 2022 · London, UK</span>
+          </div>
+          <p class="text-sm text-slate-300 mt-2">Built WebdriverIO and Java/REST Assured automation plus JMeter/Dynatrace performance suites for a mortgage platform; Employee of the Month (July 2022).</p>
+        </div>
+        <div class="card rounded-xl bg-slate-900 border border-slate-800 p-5">
+          <div class="flex flex-wrap justify-between gap-2">
+            <h3 class="font-semibold text-white">Senior / Lead Test Automation Engineer — Wipro Technologies</h3>
+            <span class="text-sm text-slate-400">Jul 2011 – Jan 2022 · London &amp; Chennai</span>
+          </div>
+          <p class="text-sm text-slate-300 mt-2">Delivered banking and payments automation, EOTRs, and SIT/UAT coordination across Agile and Waterfall programmes.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="border-t border-slate-800 pt-6 text-sm text-slate-400 flex flex-wrap justify-between gap-4">
+      <span>M.Tech Software Engineering, BITS Pilani (2012–2015) · BCA, SRM University (2008–2011)</span>
+      <span>TESTA 2023 Recognition · London, UK</span>
+    </footer>
+  </div>
+
+  <script>
+    const html = document.documentElement;
+    document.getElementById('themeToggle').addEventListener('click', () => {
+      html.classList.toggle('dark');
+      document.body.classList.toggle('bg-slate-950');
+      document.body.classList.toggle('text-slate-100');
+      document.body.classList.toggle('bg-slate-50');
+      document.body.classList.toggle('text-slate-900');
+    });
+    const buttons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('#highlightsGrid [data-tag]');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+        buttons.forEach(b => b.className = 'filter-btn px-3 py-1.5 rounded-full bg-slate-800 text-slate-200');
+        btn.className = 'filter-btn px-3 py-1.5 rounded-full bg-emerald-500 text-slate-950 font-semibold';
+        cards.forEach(card => {
+          card.style.display = (filter === 'all' || card.dataset.tag === filter) ? '' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
